@@ -1,0 +1,19 @@
+node_modules/
+**/node_modules/
+
+target/
+.next/
+dist/
+build/
+
+.env
+.env.*
+!.env.example
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Spring Boot configuration containing secrets
+backend/src/main/resources/application.properties
